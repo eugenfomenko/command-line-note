@@ -33,7 +33,7 @@ Diese Liste enthält wichtige CMD-Befehle und administrative Windows-Befehle mit
 | driverquery /v | Treiber | Zeigt detaillierte Informationen zu installierten Gerätetreibern an. |
 | slmgr.vbs /rearm | Windows-Systemlizenzierung und Aktivierung | Setzt den Windows-Aktivierungs- bzw. Lizenzierungsstatus zurück und initialisiert die Aktivierungsfrist neu. |
 | powercfg /batteryreport | Computername, System & Hardware | Erstellt einen HTML-Bericht über den Zustand des Laptop-Akkus. |
-
+| sysdm.cpl | System / Computername | Öffnet die Systemeigenschaften zur Konfiguration von Computername, Domänenzugehörigkeit, Hardware und Remotezugriff. |
 ---
 
 ### Gruppenrichtlinien, Sicherheit & Registry
