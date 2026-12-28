@@ -108,6 +108,7 @@ Diese Liste enthält wichtige CMD-Befehle und administrative Windows-Befehle mit
 
 | Befehl | Bereich | Kurzbeschreibung |
 |--------|--------|-----------------|
+| ncpa.cpl | Netzwerk – Verbindungen, Ports & Freigaben | Netzwerkverbindungen öffnen und Netzwerkadapter konfigurieren (IP-Adresse, DNS, DHCP). |
 | netstat | Netzwerk | Zeigt aktive Netzwerkverbindungen und offene Ports an. |
 | netstat -ano | Netzwerk | Zeigt alle Verbindungen inklusive PID zur Prozesszuordnung an. |
 | net share | Freigaben | Zeigt freigegebene Ordner des Computers an und unterstützt deren Verwaltung. |
