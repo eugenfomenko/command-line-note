@@ -98,6 +98,7 @@ Diese Liste enthält wichtige CMD-Befehle und administrative Windows-Befehle mit
 | nslookup myip.opendns.com resolver1.opendns.com | Netzwerkanalyse | Öffentliche IP-Adresse über OpenDNS abgefragt. |
 | getmac /v | Netzwerk – Grunddiagnose | Zeigt MAC-Adressen und Informationen zu Netzwerkadaptern an. |
 | netsh interface ipv4 show config | Netzwerk – Grunddiagnose | Zeigt die IPv4-Konfiguration aller Netzwerkadapter an. |
+| nslookup -type=SRV _ldap._tcp.dc._msdcs.ad.dentteam.net 172.20.120.254 | Netzwerk–Grunddiagnose | Fragt gezielt bei einem DNS-Server die SRV-Einträge ab. |
 
 
 
@@ -136,7 +137,7 @@ Diese Liste enthält wichtige CMD-Befehle und administrative Windows-Befehle mit
 | net user testuser /add | Benutzer | Erstellt einen neuen lokalen Benutzer mit dem Namen `testuser`. |
 | net group | Gruppen / Domäne | Verwaltet globale Domänengruppen in Active Directory. |
 | net localgroup | Gruppen | Verwaltet lokale Gruppen und zeigt deren Mitglieder an. |
-
+| net user BU02 /domain | Benutzer, Gruppen & Kontenverwaltung | Zeigt Kontoinformationen eines Domänenbenutzers an. |
 ---
 
 ### Dienste, Prozesse & Taskverwaltung
