@@ -54,6 +54,7 @@ Diese Liste enthält wichtige CMD-Befehle und administrative Windows-Befehle mit
 
 | Befehl | Bereich | Kurzbeschreibung |
 |--------|--------|-----------------|
+| bcdedit | Systemreparatur, Integrität & Datenträger | Windows-Startkonfiguration und Betriebssystempartition (osdevice) anzeigen. |
 | bcdedit /enum all | Systemreparatur, Integrität & Datenträger | Zeigt alle Windows-Starteinträge und Boot-Einstellungen an. |
 | bcdedit /store S:\EFI\Microsoft\Boot\BCD /enum all | Systemreparatur, Integrität & Datenträger | Liest die Boot-Konfiguration aus der angegebenen BCD-Datei. |
 | bcdboot C:\Windows /s S: /f UEFI | Systemreparatur, Integrität & Datenträger | Erstellt die Windows-Startdateien auf der EFI-Partition S: neu. |
